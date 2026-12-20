@@ -1,17 +1,17 @@
 {
-  "updated_utc": "2026-12-19 22:09",
+  "updated_utc": "2026-12-20 09:58",
   "lists": {
     "algeria": {
-      "total": 17,
+      "total": 18,
       "ok": 14,
       "unverified": 0,
-      "dead": 3
+      "dead": 4
     },
     "arabic": {
-      "total": 452,
-      "ok": 384,
+      "total": 462,
+      "ok": 391,
       "unverified": 7,
-      "dead": 61
+      "dead": 64
     }
   }
 }
