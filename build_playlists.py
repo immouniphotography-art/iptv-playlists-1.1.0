@@ -36,7 +36,7 @@ SOURCES = {
     # "france":  [f"{BASE}/countries/fr.m3u"],
 }
 OUT = Path("docs")
-WORKERS = 32                # عدد الاختبارات المتوازية
+WORKERS = 64                # عدد الاختبارات المتوازية
 TIMEOUT = 12                # مهلة كل طلب بالثواني
 MIN_RATIO = 1.5             # يجب أن يُحمَّل المقطع أسرع بـ 1.5 مرة من زمن عرضه
 MIN_DIRECT_BYTES = 256 * 1024   # للبث المباشر غير HLS: أقل كمية بيانات مقبولة
@@ -47,6 +47,9 @@ KEEP_GEO = True             # القنوات الموسومة Geo-blocked الت
 UA = ("Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/120.0 Safari/537.36")
 HEADER_OPTS = ("http-referrer", "http-user-agent", "http-origin")
+"world":  [f"{BASE}/index.m3u"],
+"sports": [f"{BASE}/categories/sports.m3u"],
+"kids":   [f"{BASE}/categories/kids.m3u"],
 # ─────────────────────────────────────────────────────────────────────────────
 
 
