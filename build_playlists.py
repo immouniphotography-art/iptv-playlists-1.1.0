@@ -30,6 +30,9 @@ SOURCES = {
     # اسم القائمة : روابط المصادر
     "algeria": [f"{BASE}/countries/dz.m3u"],
     "arabic": [f"{BASE}/languages/ara.m3u"],
+     "world":  [f"{BASE}/index.m3u"],
+    "sports": [f"{BASE}/categories/sports.m3u"],
+    "kids":   [f"{BASE}/categories/kids.m3u"],
     # أمثلة لإضافة قوائم أخرى (أزل # للتفعيل):
     # "sports":  [f"{BASE}/categories/sports.m3u"],
     # "news":    [f"{BASE}/categories/news.m3u"],
@@ -46,10 +49,7 @@ PER_CHANNEL_LITE = 1        # وفي القائمة الخفيفة
 KEEP_GEO = True             # القنوات الموسومة Geo-blocked التي فشلت من الخادم تُبقى في آخر القائمة
 UA = ("Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/120.0 Safari/537.36")
-HEADER_OPTS = ("http-referrer", "http-user-agent", "http-origin")
-"world":  [f"{BASE}/index.m3u"],
-"sports": [f"{BASE}/categories/sports.m3u"],
-"kids":   [f"{BASE}/categories/kids.m3u"],
+
 # ─────────────────────────────────────────────────────────────────────────────
 
 
