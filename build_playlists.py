@@ -49,7 +49,7 @@ PER_CHANNEL_LITE = 1        # وفي القائمة الخفيفة
 KEEP_GEO = True             # القنوات الموسومة Geo-blocked التي فشلت من الخادم تُبقى في آخر القائمة
 UA = ("Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/120.0 Safari/537.36")
-
+HEADER_OPTS = ("http-referrer", "http-user-agent", "http-origin")
 # ─────────────────────────────────────────────────────────────────────────────
 
 
