@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-22 11:21",
+  "updated_utc": "2026-12-23 11:29",
   "lists": {
     "algeria": {
       "total": 18,
@@ -8,28 +8,28 @@
       "dead": 4
     },
     "arabic": {
-      "total": 469,
-      "ok": 324,
+      "total": 472,
+      "ok": 388,
       "unverified": 7,
-      "dead": 138
+      "dead": 77
     },
     "world": {
-      "total": 11592,
-      "ok": 7783,
-      "unverified": 373,
-      "dead": 3436
+      "total": 11487,
+      "ok": 7741,
+      "unverified": 371,
+      "dead": 3375
     },
     "sports": {
-      "total": 558,
-      "ok": 312,
+      "total": 550,
+      "ok": 349,
       "unverified": 13,
-      "dead": 233
+      "dead": 188
     },
     "kids": {
-      "total": 462,
+      "total": 452,
       "ok": 304,
       "unverified": 16,
-      "dead": 142
+      "dead": 132
     }
   }
 }
