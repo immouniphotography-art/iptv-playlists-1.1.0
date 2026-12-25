@@ -1,35 +1,35 @@
 {
-  "updated_utc": "2026-12-24 11:27",
+  "updated_utc": "2026-12-25 11:35",
   "lists": {
     "algeria": {
-      "total": 18,
-      "ok": 15,
+      "total": 19,
+      "ok": 16,
       "unverified": 0,
       "dead": 3
     },
     "arabic": {
-      "total": 472,
+      "total": 476,
       "ok": 389,
-      "unverified": 7,
-      "dead": 76
+      "unverified": 8,
+      "dead": 79
     },
     "world": {
-      "total": 11451,
-      "ok": 7930,
-      "unverified": 375,
-      "dead": 3146
+      "total": 11482,
+      "ok": 8033,
+      "unverified": 380,
+      "dead": 3069
     },
     "sports": {
       "total": 547,
-      "ok": 354,
+      "ok": 373,
       "unverified": 13,
-      "dead": 180
+      "dead": 161
     },
     "kids": {
-      "total": 452,
-      "ok": 317,
-      "unverified": 17,
-      "dead": 118
+      "total": 465,
+      "ok": 331,
+      "unverified": 18,
+      "dead": 116
     }
   }
 }
